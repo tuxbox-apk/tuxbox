@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.5.7aXmaS",
-  "apkUrl": "https://github.com/tuxbox-apk/tuxbox/releases/download/v2/TuXBox-1.5.7aXmaS.apk",
-  "changelog": "OTA integriert"
+  "versionCode": 4,
+  "versionName": "1.5.8XmaS",
+  "apkUrl": "https://github.com/tuxbox-apk/tuxbox/releases/download/v2/TuXBox-1.5.8XmaS.apk",
+  "changelog": "BugFix"
 }
